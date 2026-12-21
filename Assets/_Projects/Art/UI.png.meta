@@ -51,7 +51,7 @@ TextureImporter:
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 0
+    enableMipMap: 1
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -500,21 +500,21 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      UI_Button_Blue: -1557013538026691241
-      UI_Button_Red: -8346291274449466048
-      UI_Button_Green: -273060469431498887
-      UI_Panel_Header: 8391660652416901024
-      UI_PlayerBar_Blue: -343943630576144839
-      UI_PlayerBar_Red: 1652299931923453484
-      UI_Scoreboard_Timer: 7301787903208175943
       UI_Banner_Gold: 8135491252444373717
-      UI_Pause: 492174521377706177
-      UI_Settings: -3879667314995112399
-      UI_Restart: -7547924198740883585
-      UI_Kick: -8081169631480828808
+      UI_Button_Blue: -1557013538026691241
+      UI_Button_Green: -273060469431498887
+      UI_Button_Red: -8346291274449466048
       UI_Jump: -6175821453189723472
+      UI_Kick: -8081169631480828808
       UI_MoveLeft: -2290985124935951865
       UI_MoveRight: -3898954476970144269
+      UI_Panel_Header: 8391660652416901024
+      UI_Pause: 492174521377706177
+      UI_PlayerBar_Blue: -343943630576144839
+      UI_PlayerBar_Red: 1652299931923453484
+      UI_Restart: -7547924198740883585
+      UI_Scoreboard_Timer: 7301787903208175943
+      UI_Settings: -3879667314995112399
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

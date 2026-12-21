@@ -1,0 +1,86 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: fabf9382e5fd6094ea5573760914c08c, type: 3}
+  m_Name: GameplaySettings
+  m_EditorClassIdentifier: HeadBall.Simulation::HeadBall.Simulation.GameplaySettings
+  Pitch:
+    HalfWidth: 9.6
+    CeilingHeight: 8.7
+    GoalLineX: 6.85
+    CrossbarHeight: 2.84
+    RoofHeightAtWall: 3.25
+    CrossbarRadius: 0.12
+    NetBackX: 9.2
+    PlayerLimitX: 6.7
+    GoalMouthSlope: 3
+  Movement:
+    MaxSpeed: 7.2
+    GroundAcceleration: 75
+    GroundDeceleration: 85
+    TurnAcceleration: 125
+    AirAcceleration: 48
+    AirDeceleration: 22
+    JumpVelocity: 12.4
+    Gravity: 31
+    FallGravityMultiplier: 1.35
+    MaxFallSpeed: 20
+    JumpCutMultiplier: 0.5
+    CoyoteTicks: 5
+    JumpBufferTicks: 7
+    BodyRadius: 0.32
+    BodySegment: {x: 0.32, y: 1.05}
+    HeadRadius: 0.54
+    HeadHeight: 1.76
+    PushRadius: 0.52
+  Kick:
+    StartupTicks: 1
+    ActiveTicks: 9
+    TotalTicks: 18
+    CooldownTicks: 21
+    BufferTicks: 7
+    HitboxOffset: {x: 0.62, y: 0.45}
+    HitboxRadius: 0.58
+    NeutralShot: {x: 38, y: 14}
+    DrivenShot: {x: 20, y: 17.5}
+    LobShot: {x: 62, y: 14.5}
+    VolleyShot: {x: 4, y: 19}
+    VelocityInheritance: 0.25
+    HeightInfluence: 2.5
+    ClashPopSpeed: 12
+    PowerShotSpeed: 17
+    PowerShotTicks: 40
+  Ball:
+    Radius: 0.42
+    Gravity: 19
+    MaxSpeed: 22
+    AirDrag: 0.12
+    RollDeceleration: 2.4
+    GroundBounce: 0.74
+    GroundGrip: 0.96
+    WallBounce: 0.8
+    PostBounce: 0.65
+    NetBounce: 0.12
+    RestSpeed: 1.1
+    HeadBounce: 0.62
+    HeadMinSpeed: 5.2
+    JumpHeaderBoost: 4
+    BodyBounce: 0.42
+    BodyMinSpeed: 1.6
+    SqueezePopSpeed: 9
+  Match:
+    DurationSeconds: 90
+    StartCountdownSeconds: 3
+    KickoffCountdownSeconds: 1.5
+    GoalCelebrationSeconds: 2.4
+    PlayerSpawn: {x: 3.6, y: 0}
+    BallSpawn: {x: 0, y: 4.2}
+    KickoffBallSpeed: 1.2

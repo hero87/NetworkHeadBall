@@ -1,0 +1,7 @@
+{
+  "name": "HeadBall.Simulation",
+  "rootNamespace": "HeadBall.Simulation",
+  "references": [],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

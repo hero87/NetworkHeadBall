@@ -1,0 +1,6 @@
+{
+  "name": "HeadBall.App",
+  "rootNamespace": "HeadBall.App",
+  "references": ["HeadBall.Simulation", "HeadBall.Networking", "HeadBall.Presentation", "HeadBall.Input", "HeadBall.UI", "FishNet.Runtime"],
+  "autoReferenced": true
+}

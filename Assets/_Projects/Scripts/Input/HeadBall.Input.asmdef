@@ -1,0 +1,6 @@
+{
+  "name": "HeadBall.Input",
+  "rootNamespace": "HeadBall.Input",
+  "references": ["HeadBall.Simulation", "Unity.InputSystem"],
+  "autoReferenced": true
+}

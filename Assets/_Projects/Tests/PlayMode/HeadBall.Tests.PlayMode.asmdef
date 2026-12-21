@@ -1,0 +1,13 @@
+{
+  "name": "HeadBall.Tests.PlayMode",
+  "rootNamespace": "HeadBall.Tests",
+  "references": [
+    "HeadBall.Simulation", "HeadBall.Networking", "HeadBall.Presentation", "HeadBall.UI",
+    "Unity.InputSystem", "Unity.TextMeshPro", "UnityEngine.UI", "UnityEngine.TestRunner"
+  ],
+  "includePlatforms": [],
+  "overrideReferences": true,
+  "precompiledReferences": ["nunit.framework.dll"],
+  "autoReferenced": false,
+  "defineConstraints": ["UNITY_INCLUDE_TESTS"]
+}

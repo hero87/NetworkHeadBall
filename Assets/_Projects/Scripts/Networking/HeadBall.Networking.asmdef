@@ -1,0 +1,7 @@
+{
+  "name": "HeadBall.Networking",
+  "rootNamespace": "HeadBall.Networking",
+  "references": ["HeadBall.Simulation", "FishNet.Runtime", "GameKit.Dependencies"],
+  "autoReferenced": true,
+  "noEngineReferences": false
+}

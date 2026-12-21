@@ -1,0 +1,6 @@
+{
+  "name": "HeadBall.Presentation",
+  "rootNamespace": "HeadBall.Presentation",
+  "references": ["HeadBall.Simulation", "HeadBall.Networking", "HeadBall.Audio"],
+  "autoReferenced": true
+}

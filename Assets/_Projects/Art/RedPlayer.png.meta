@@ -24,7 +24,7 @@ TextureImporter:
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 0
+    enableMipMap: 1
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -275,12 +275,12 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      RedPlayer_Head: -3818393354303293454
-      RedPlayer_Torso: -6043221942087093610
-      RedPlayer_Arm_Reaching: 7368235543290197157
       RedPlayer_Arm_Bent: -7161745479010698381
+      RedPlayer_Arm_Reaching: 7368235543290197157
+      RedPlayer_Head: -3818393354303293454
       RedPlayer_Leg_FrontView: 4553143700000857586
       RedPlayer_Leg_SideView: -9065198835352781739
+      RedPlayer_Torso: -6043221942087093610
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

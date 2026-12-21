@@ -33,7 +33,7 @@ TextureImporter:
   serializedVersion: 13
   mipmaps:
     mipMapMode: 0
-    enableMipMap: 0
+    enableMipMap: 1
     sRGBTexture: 1
     linearTexture: 0
     fadeOut: 0
@@ -350,15 +350,15 @@ TextureImporter:
     spriteCustomMetadata:
       entries: []
     nameFileIdTable:
-      Effect_Impact_Starburst: 9188709469293079776
-      Effect_Impact_Ring: -5264800048011051007
-      Effect_Speed_Smoke: 4451685568764486134
-      Effect_Landing_Dust: 424735719573389290
+      Effect_Confetti: 2654466350385107641
       Effect_Flame_Blue: 5683043610625277091
       Effect_Flame_Orange: 5368247228918374021
-      Effect_Confetti: 2654466350385107641
-      Effect_Star_Shower: -6425596773555380373
+      Effect_Impact_Ring: -5264800048011051007
+      Effect_Impact_Starburst: 9188709469293079776
       Effect_Kick_Swoosh: 4485887788813305232
+      Effect_Landing_Dust: 424735719573389290
+      Effect_Speed_Smoke: 4451685568764486134
+      Effect_Star_Shower: -6425596773555380373
   mipmapLimitGroupName: 
   pSDRemoveMatte: 0
   userData: 

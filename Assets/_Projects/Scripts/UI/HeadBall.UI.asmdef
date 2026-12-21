@@ -1,0 +1,6 @@
+{
+  "name": "HeadBall.UI",
+  "rootNamespace": "HeadBall.UI",
+  "references": ["HeadBall.Simulation", "HeadBall.Networking", "HeadBall.Presentation", "HeadBall.Input", "HeadBall.Audio", "Unity.InputSystem", "Unity.TextMeshPro", "UnityEngine.UI"],
+  "autoReferenced": true
+}
