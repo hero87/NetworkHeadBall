@@ -1,0 +1,56 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 30e2986a1adfd1c43a54d348180378f7, type: 3}
+  m_Name: GameConfig
+  m_EditorClassIdentifier: Assembly-CSharp::NetworkHeadBall.Config.GameConfig
+  MoveSpeed: 8.4
+  GroundAcceleration: 72
+  GroundDeceleration: 64
+  GroundTurnAcceleration: 96
+  AirAcceleration: 46
+  AirDeceleration: 18
+  JumpVelocity: 12.6
+  RiseGravityMultiplier: 2.6
+  FallGravityMultiplier: 3.7
+  LowJumpGravityMultiplier: 4.6
+  MaxFallSpeed: 19
+  CoyoteTime: 0.1
+  JumpBufferTime: 0.12
+  KickBufferTime: 0.1
+  KickCooldown: 0.34
+  KickReachX: 1.65
+  KickReachY: 1.35
+  KickOffsetX: 0.65
+  KickOffsetY: -0.25
+  GroundKickSpeed: 16.5
+  GroundKickLift: 6.2
+  LobKickSpeed: 12.2
+  LobKickLift: 11.4
+  AerialKickSpeed: 18.2
+  AerialKickLift: 3.8
+  KickSpinSpeed: 720
+  HeaderImpulseBoost: 3.2
+  BallGravityScale: 2.15
+  BallMaxSpeed: 23.5
+  BallMaxAngularSpeed: 1080
+  BallBounceFloorThreshold: 0.55
+  BallLinearDamping: 0.18
+  BallAngularDamping: 0.45
+  BallPowerTrailSpeed: 12.5
+  MatchDurationSeconds: 90
+  CountdownSeconds: 3
+  GoalCelebrationSeconds: 2.4
+  PostGoalCountdownSeconds: 1.5
+  KickShakeIntensity: 0.14
+  GoalShakeIntensity: 0.38
+  CameraFollowStrengthX: 0.08
+  CameraMaxOffsetX: 0.55
