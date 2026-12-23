@@ -1,0 +1,37 @@
+%YAML 1.1
+%TAG !u! tag:unity3d.com,2011:
+--- !u!114 &11400000
+MonoBehaviour:
+  m_ObjectHideFlags: 0
+  m_CorrespondingSourceObject: {fileID: 0}
+  m_PrefabInstance: {fileID: 0}
+  m_PrefabAsset: {fileID: 0}
+  m_GameObject: {fileID: 0}
+  m_Enabled: 1
+  m_EditorHideFlags: 0
+  m_Script: {fileID: 11500000, guid: 9bd848836552b644895f204380647da9, type: 3}
+  m_Name: Arcade
+  m_EditorClassIdentifier: Assembly-CSharp::Striker.MatchRules
+  seconds: 90
+  countdown: 3
+  celebration: 2.1
+  goalLine: 7.6
+  crossbar: 2.85
+  ceiling: 7.3
+  speed: 6.9
+  acceleration: 53
+  braking: 65
+  airControl: 0.78
+  jumpSpeed: 11.4
+  gravity: 32
+  jumpBuffer: 7
+  kickCooldown: 21
+  contactTicks: 6
+  reach: 1.49
+  shotSpeed: 15.8
+  loft: 34
+  radius: 0.375
+  ballGravity: 19.5
+  bounce: 0.74
+  headerBounce: 0.8
+  maxSpeed: 23
